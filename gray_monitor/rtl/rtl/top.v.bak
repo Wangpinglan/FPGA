@@ -1,0 +1,22 @@
+module(
+input   wire            pclk    ,
+input   wire            rst_n   ,
+output  wire            HSYNC   ,
+output  wire            VSYNC   ,
+output  wire    [15:0]  DATA_RGB
+);
+
+assign  DATA_RGB = 16'hf80000;
+
+
+vga vga_u(
+.   pclk    (pclk ),
+.   rst_n   (rst_n),
+.   HSYNC   (HSYNC),
+.   VSYNC   (VSYNC)
+);
+
+
+
+
+endmodule

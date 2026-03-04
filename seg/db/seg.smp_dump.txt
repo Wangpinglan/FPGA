@@ -1,0 +1,9 @@
+
+State Machine - |seg_top|ctrl:ctrl_u|cur_state
+Name cur_state.S6 cur_state.S5 cur_state.S4 cur_state.S3 cur_state.S2 cur_state.S1 
+cur_state.S1 0 0 0 0 0 0 
+cur_state.S2 0 0 0 0 1 1 
+cur_state.S3 0 0 0 1 0 1 
+cur_state.S4 0 0 1 0 0 1 
+cur_state.S5 0 1 0 0 0 1 
+cur_state.S6 1 0 0 0 0 1 

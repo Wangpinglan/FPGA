@@ -1,0 +1,55 @@
+module vga(
+input   wire    pclk    ,
+input   wire    rst_n   ,
+output  wire    HSYNC   ,
+output  wire    VSYNC
+);
+
+parameter   H_Total =   800   ,
+            H_Addr  =   640   ,
+            H_Left  =   8     ,
+            H_Back  =   40    ,
+            H_Sync  =   96    ,
+            H_Front =   8     ,
+            H_Right =   8     ;
+
+
+parameter   V_Total  =   525,
+            V_Addr   =   400,
+            V_Top    =   8  ,
+            V_Back   =   25 ,
+            V_Sync   =   2  ,
+            V_Front  =   2  ,
+            V_bottom =   8  ;
+
+reg [15:0] cnt_h,cnt_v;
+
+
+always @(posedge pclk) 
+if(!rst_n)
+    cnt_h<=0;
+else if(cnt_h == H_Total -1)
+    cnt_h<=0;
+else
+    cnt_h<=cnt+1;
+
+always @(posedge pclk) 
+if(!rst_n)
+    cnt_v<=0;
+else if(cnt_h == H_Total -1)begin
+    if(cnt_v == V_Total -1);
+        cnt_v<=0;
+    else
+        cnt_v<=cnt_v +1;
+end
+else
+    cnt_v<=cnt_v;
+
+
+
+assign  HSYNC   =   ( cnt_h <   H_Sync) ?1:0
+assign  VSYNC   =   ( cnt_h <   V_Sync) ?1:0
+
+
+
+endmodule

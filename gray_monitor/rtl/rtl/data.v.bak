@@ -1,0 +1,14 @@
+module  data(
+input   wire            pclk    ,
+input   wire            rst_n   ,
+output  wire    [15:0]  DATA_RGB,
+);
+
+always@(posedge pclk)
+if(!rst_n)
+    DATA_RGB<=0;
+else
+    DATA_RGB<=16'hf800;
+
+
+endmodule

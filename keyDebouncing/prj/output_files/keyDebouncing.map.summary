@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Wed Apr 30 10:12:01 2025
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : keyDebouncing
+Top-level Entity Name : keyDebouncing
+Family : Cyclone IV E
+Total logic elements : 42
+    Total combinational functions : 42
+    Dedicated logic registers : 31
+Total registers : 31
+Total pins : 4
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

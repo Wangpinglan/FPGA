@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Tue Apr 29 20:13:10 2025
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : flowingLed
+Top-level Entity Name : flowingLed
+Family : Cyclone IV E
+Total logic elements : 40
+    Total combinational functions : 40
+    Dedicated logic registers : 31
+Total registers : 31
+Total pins : 6
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

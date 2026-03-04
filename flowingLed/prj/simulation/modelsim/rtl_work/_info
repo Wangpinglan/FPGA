@@ -1,0 +1,55 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/FPGA_PROJECTS/flowingLed/prj/simulation/modelsim
+vflowingLed
+Z1 !s110 1745929070
+!i10b 1
+!s100 I?Pn@D@Le=a]8W<JHINQJ1
+I=;nL7i_T4[:C@iXT6[5MD1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1745927408
+8D:/FPGA_PROJECTS/flowingLed/src/flowingLed.v
+FD:/FPGA_PROJECTS/flowingLed/src/flowingLed.v
+L0 1
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1745929069.000000
+!s107 D:/FPGA_PROJECTS/flowingLed/src/flowingLed.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/FPGA_PROJECTS/flowingLed/src|D:/FPGA_PROJECTS/flowingLed/src/flowingLed.v|
+!i113 1
+Z4 o-vlog01compat -work work
+!s92 -vlog01compat -work work +incdir+D:/FPGA_PROJECTS/flowingLed/src
+Z5 tCvgOpt 0
+nflowing@led
+vtb
+R1
+!i10b 1
+!s100 le26@Md^SVA_Vg>OQlTMM1
+IGnPO>F3gdQPQ9<:Tj[H]H0
+R2
+R0
+w1745929061
+8D:/FPGA_PROJECTS/flowingLed/prj/../../flowingLed_fsm/sim/tb.v
+FD:/FPGA_PROJECTS/flowingLed/prj/../../flowingLed_fsm/sim/tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1745929070.000000
+!s107 D:/FPGA_PROJECTS/flowingLed/prj/../../flowingLed_fsm/sim/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/FPGA_PROJECTS/flowingLed/prj/../../flowingLed_fsm/sim|D:/FPGA_PROJECTS/flowingLed/prj/../../flowingLed_fsm/sim/tb.v|
+!i113 1
+R4
+!s92 -vlog01compat -work work +incdir+D:/FPGA_PROJECTS/flowingLed/prj/../../flowingLed_fsm/sim
+R5
